@@ -1,6 +1,6 @@
 <sub>[🏠 Roadmap](README.md) · [🧭 Pick your path](README.md#-pick-your-path) · [🗺️ Phases](phases/1-foundations.md) · [🏗️ Portfolio](portfolio/README.md) · [🎤 Interviews](interview.md) · [✅ Tracker](2027-tracker.md) · [📚 Resources](resources.md)</sub>
 
-# The role and the market
+# 📊 The role and the market
 
 ## Where the title comes from
 
@@ -66,3 +66,9 @@ implementation roles first (see the [freshers track](tracks/freshers.md)). Some 
 Only posted ranges are reliable, and they are US figures: Palantir FDSE New Grad $135,000-$145,000; OpenAI FDE
 $185,000-$300,000 plus equity; Anthropic FDE $280,000-$320,000 (postings read December 2026). Pay elsewhere is
 much lower and varies a lot; check current postings for your city.
+
+<div align="center">
+
+[🏠 Roadmap](README.md) · [🏢 Employers](employers.md) · **[🧭 Pick your path →](README.md#-pick-your-path)**
+
+</div>

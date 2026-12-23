@@ -1,6 +1,12 @@
 <sub>[🏠 Roadmap](../README.md) · [🗺️ Phases](../phases/1-foundations.md) · [🧭 Pick your path](../README.md#-pick-your-path) · [🎤 Interviews](../interview.md) · [✅ Tracker](../2027-tracker.md)</sub>
 
-# The 2027 FDE portfolio: three projects
+# 🏗️ The 2027 FDE portfolio: three projects
+
+> | # | project | proves you can | built from |
+> | :---: | --- | --- | --- |
+> | 1 | [Permission-aware knowledge assistant](#1-permission-aware-enterprise-knowledge-assistant) | work with messy enterprise data and access rules | [Phase 1](../phases/1-foundations.md) + [Phase 2](../phases/2-applied-ai-rag.md) |
+> | 2 | [Workflow agent over MCP](#2-workflow-agent-over-mcp) | connect AI to real tools safely | [Phase 3](../phases/3-agents-mcp.md) |
+> | 3 | [Incident-investigation agent with evals](#3-incident-investigation-agent-with-evals) | prove it works with numbers | [Phase 4](../phases/4-evals-security-deploy.md) |
 
 **Start 2027 with a new portfolio.** Each project mirrors something FDEs are hired to do: get an AI system
 working on messy customer data, connect it to real tools safely, and prove it works with numbers.
@@ -28,6 +34,8 @@ restricted."
 
 **Show in the README:** a side-by-side of the same question asked by two users with different access.
 
+**Stack ideas:** FastAPI · PostgreSQL + [pgvector](https://github.com/pgvector/pgvector) · any LLM API · a small React UI. **Inspiration:** FDE Cookbook recipe 02, "Search and Q&A over 10 million bank documents".
+
 ## 2. Workflow agent over MCP
 
 *Grows from phase 3.*
@@ -40,6 +48,8 @@ restricted."
 - Evals: task completion rate and correct-action rate on 50 sample requests; time saved per request (measured on your samples).
 
 **Show in the README:** a recorded run from request to approved action, plus the audit log.
+
+**Stack ideas:** [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) · an agent framework or plain loop · [Temporal](https://docs.temporal.io/) for durability. **Inspiration:** FDE Cookbook recipes 08 (tool gateway) and 12 (approvals and undo).
 
 ## 3. Incident-investigation agent with evals
 
@@ -54,6 +64,8 @@ they can even start."
 - Prompt-injection tests (a malicious log line) added to the eval suite; cost per investigation.
 
 **Show in the README:** the eval table before and after one improvement.
+
+**Stack ideas:** [OpenTelemetry](https://opentelemetry.io/docs/) or [Langfuse](https://langfuse.com/docs) tracing · [promptfoo](https://www.promptfoo.dev/docs/intro/) or your own eval runner. **Inspiration:** FDE Cookbook recipes 19 (eval system) and 20 (prove the assistant got worse).
 
 ---
 
@@ -88,3 +100,9 @@ Copy this into each project as `BUSINESS_CASE.md`:
 **Risks & limits:** what it does not do, security considerations, what a real rollout needs next.
 **Next step:** what I would build in the next two weeks with this customer.
 ```
+
+<div align="center">
+
+[🏠 Roadmap](../README.md) · [🎤 Interviews](../interview.md) · **[✅ Tracker →](../2027-tracker.md)**
+
+</div>

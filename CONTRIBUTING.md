@@ -1,6 +1,6 @@
 <sub>[🏠 Roadmap](README.md) · [🧭 Pick your path](README.md#-pick-your-path) · [🗺️ Phases](phases/1-foundations.md) · [🏗️ Portfolio](portfolio/README.md) · [🎤 Interviews](interview.md) · [✅ Tracker](2027-tracker.md) · [📚 Resources](resources.md)</sub>
 
-# Contributing
+# 🤝 Contributing
 
 Suggestions that help beginners and career switchers are very welcome.
 
@@ -10,3 +10,9 @@ Suggestions that help beginners and career switchers are very welcome.
 
 Please keep it practical: free or clearly labelled paid resources, no affiliate links, and credit other people's
 work with a link rather than copying it.
+
+<div align="center">
+
+[🏠 Roadmap](README.md)
+
+</div>
