@@ -80,7 +80,7 @@ flowchart LR
 
 The week counts assume about **10-12 hours a week** and that you can already code. Be honest about your start:
 
-- **No software experience:** community roadmaps estimate **12-24 months**.
+- **No software experience:** one community roadmap ([thecoder8890](https://github.com/thecoder8890/forward-deployed-engineer-roadmap)) estimates **12-24 months**.
 - **Experienced software engineer:** about **90-120 days** (FDE Cookbook).
 - **Solutions architect or professional services:** about **60-90 days** (FDE Cookbook).
 

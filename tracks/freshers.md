@@ -4,7 +4,7 @@
 
 > | 🧭 you have | 🕳️ you lack | 🚪 your doors in | ⏱️ honest timeline |
 > | --- | --- | --- | --- |
-> | time, energy, nothing to unlearn | proof you can work with a real customer | new-grad FDE programmes, adjacent roles | 12-24 months from zero coding; less if you already code |
+> | time, energy, nothing to unlearn | proof you can work with a real customer | new-grad FDE programmes, adjacent roles | 12-24 months from zero coding (one community estimate); less if you already code |
 
 ## First, the honest truth
 
