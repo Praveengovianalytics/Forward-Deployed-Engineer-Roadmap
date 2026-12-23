@@ -1,3 +1,5 @@
+<sub>[🏠 Roadmap](README.md) · [🧭 Pick your path](README.md#-pick-your-path) · [🗺️ Phases](phases/1-foundations.md) · [🏗️ Portfolio](portfolio/README.md) · [🎤 Interviews](interview.md) · [✅ Tracker](2027-tracker.md) · [📚 Resources](resources.md)</sub>
+
 # My 2027 FDE tracker
 
 Copy this into an issue in your fork ("My 2027 FDE plan") and tick as you go. Pace assumes about 10-12 hours a

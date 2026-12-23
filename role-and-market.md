@@ -1,3 +1,5 @@
+<sub>[🏠 Roadmap](README.md) · [🧭 Pick your path](README.md#-pick-your-path) · [🗺️ Phases](phases/1-foundations.md) · [🏗️ Portfolio](portfolio/README.md) · [🎤 Interviews](interview.md) · [✅ Tracker](2027-tracker.md) · [📚 Resources](resources.md)</sub>
+
 # The role and the market
 
 ## Where the title comes from

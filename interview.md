@@ -1,3 +1,5 @@
+<sub>[🏠 Roadmap](README.md) · [🧭 Pick your path](README.md#-pick-your-path) · [🗺️ Phases](phases/1-foundations.md) · [🏗️ Portfolio](portfolio/README.md) · [🎤 Interviews](interview.md) · [✅ Tracker](2027-tracker.md) · [📚 Resources](resources.md)</sub>
+
 # FDE interview prep
 
 FDE interview loops vary by company, but most combine four kinds of rounds. Prepare for all four.

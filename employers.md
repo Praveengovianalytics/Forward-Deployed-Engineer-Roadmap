@@ -1,3 +1,5 @@
+<sub>[🏠 Roadmap](README.md) · [🧭 Pick your path](README.md#-pick-your-path) · [🗺️ Phases](phases/1-foundations.md) · [🏗️ Portfolio](portfolio/README.md) · [🎤 Interviews](interview.md) · [✅ Tracker](2027-tracker.md) · [📚 Resources](resources.md)</sub>
+
 # Tailor your portfolio to the employer
 
 FDE roles share a core (Python, APIs, data, LLM apps, customer skills), but each kind of employer weighs things

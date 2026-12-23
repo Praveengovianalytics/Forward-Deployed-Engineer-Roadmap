@@ -1,3 +1,5 @@
+<sub>[🏠 Roadmap](../README.md) · [🎓 Freshers](freshers.md) · [🔀 Switchers](switchers.md) · [🗺️ Phase 1](../phases/1-foundations.md) · [🏗️ Portfolio](../portfolio/README.md) · [✅ Tracker](../2027-tracker.md)</sub>
+
 # Track: freshers and students
 
 Be honest with yourself first: roadmap.sh says "FDE is not a beginner role", and community roadmaps estimate 12-24

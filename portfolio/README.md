@@ -1,3 +1,5 @@
+<sub>[🏠 Roadmap](../README.md) · [🗺️ Phases](../phases/1-foundations.md) · [🧭 Pick your path](../README.md#-pick-your-path) · [🎤 Interviews](../interview.md) · [✅ Tracker](../2027-tracker.md)</sub>
+
 # The 2027 FDE portfolio: three projects
 
 **Start 2027 with a new portfolio.** Each project mirrors something FDEs are hired to do: get an AI system

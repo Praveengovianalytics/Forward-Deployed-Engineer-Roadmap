@@ -1,3 +1,5 @@
+<sub>[🏠 Roadmap](../README.md) · [🎓 Freshers](freshers.md) · [🔀 Switchers](switchers.md) · [🗺️ Phase 1](../phases/1-foundations.md) · [🏗️ Portfolio](../portfolio/README.md) · [✅ Tracker](../2027-tracker.md)</sub>
+
 # Track: career switchers
 
 You already have something FDE teams value: engineering depth, ML depth, domain knowledge or customer experience.

@@ -1,3 +1,5 @@
+<sub>[🏠 Roadmap](../README.md) · [🧭 Pick your path](../README.md#-pick-your-path) · [1](1-foundations.md) · [2](2-applied-ai-rag.md) · [3](3-agents-mcp.md) · [4](4-evals-security-deploy.md) · [5](5-discovery-portfolio.md) · [🏗️ Portfolio](../portfolio/README.md) · [✅ Tracker](../2027-tracker.md)</sub>
+
 # Phase 4: Evals, security & cloud deployment
 
 **Suggested pace:** 4-5 weeks (mid May - June 2027) · **Goal:** prove it works, keep it safe, run it where the

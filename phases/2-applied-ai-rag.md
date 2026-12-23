@@ -1,3 +1,5 @@
+<sub>[🏠 Roadmap](../README.md) · [🧭 Pick your path](../README.md#-pick-your-path) · [1](1-foundations.md) · [2](2-applied-ai-rag.md) · [3](3-agents-mcp.md) · [4](4-evals-security-deploy.md) · [5](5-discovery-portfolio.md) · [🏗️ Portfolio](../portfolio/README.md) · [✅ Tracker](../2027-tracker.md)</sub>
+
 # Phase 2: Applied AI, RAG & context engineering
 
 **Suggested pace:** 4-5 weeks (March 2027) · **Goal:** move past "a prompt in a text box" to systems that answer
